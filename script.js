@@ -1,42 +1,69 @@
-let nombre = "Teresa";
-let edad = 30;
-edad = 50;
-let ciudad = "Santa Cruz";
-let saludo = "¡Hola, mundo!";
-saludo = "Adios, mundo!";
-console.log(nombre, edad, ciudad, saludo);
-console.log("Hola " + nombre)
+//Funciones
 
-const NOMBRE = "Teresa";
-
-let frase = `Hola soy ${NOMBRE}`;
-console.log(frase);
-
-const PI = 3.14159;
-console.log(PI);
-console.log(PI + 1)
-console.log(PI * 2)
-
-let estudiante = true;
-let aprobado = false;
-console.log(estudiante, aprobado);
-console.log("¿Es estudiante?", estudiante);
-console.log("¿Está aprobado?", aprobado);
-
-let colores = ["rojo", "verde", "azul"];
-console.log(colores[0]);
-console.log(colores[1]);
-console.log(colores[2]);
-console.log(colores.length);
-
-//objeto
-const persona = {
-    nombre: "Teresa",
-    edad:19,
-    ciudad:"Santa Cruz",
-    estudiante: true
+function mostrarMensaje() {
+ alert("¡Hola desde el taller de programacion");
+}
+function saludar() {
+ console.log("Hola, bienvenidos!");
 }
 
-console.log(persona);
-console.log(persona.nombre);
-console.log(persona.estudiante);
+saludar(); 
+
+function adios(){
+    console.log("Adios, hasta luego!");
+}
+adios();
+
+function saludar(nombre) {
+  console.log("Hola " + nombre);
+}
+saludar("Carlos"); 
+saludar("María");
+
+function sumar(a, b) {
+  return a + b;
+}
+let resultado = sumar(3, 5);
+console.log("El resultado de la suma es: " + resultado);
+
+function presentarse(nombre, edad) {
+  console.log("Me llamo " + nombre +
+  " y tengo " + edad + " años");
+}
+
+presentarse("Ana", 18);
+
+//Condicionales
+
+if (edad >= 18) {
+  console.log("Eres mayor de edad");
+}
+
+if (edad >= 18) {
+  console.log("Mayor de edad");
+} else {
+  console.log("Menor de edad");
+}
+
+if (nota >= 90) {
+ console.log("Excelente");
+} else if (nota >= 60) {
+ console.log("Aprobado");
+} else {
+ console.log("Reprobado");
+}
+
+//Miemtras
+
+let dia = 4;
+
+switch(dia) {
+case 1: console.log("Lunes"); 
+case 2: console.log("Martes"); 
+case 3: console.log("Miércoles"); 
+case 4: console.log("Jueves"); 
+case 5: console.log("Viernes"); 
+case 6: console.log("Sábado"); 
+case 7: console.log("Domingo"); 
+default: console.log("Día inválido");
+}
